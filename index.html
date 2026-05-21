@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<!--
+  index.html
+  Estructura principal de la landing page de NOVA Studio.
+  El HTML define el contenido; el look premium vive principalmente en styles.css.
+-->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>NOVA Digital Studio | Pack Web Express</title>
+  <meta name="description" content="Páginas web profesionales para negocios en Colombia, conectadas a WhatsApp y redes sociales.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-art" aria-hidden="true">
+    <span class="orb orb-one"></span>
+    <span class="orb orb-two"></span>
+    <span class="paint-stroke stroke-one"></span>
+    <span class="paint-stroke stroke-two"></span>
+  </div>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <img src="assets/images/nova-logo.png" alt="NOVA Studio">
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+        Menú
+      </button>
+
+      <div class="nav-links">
+        <a href="#paquetes">Paquetes</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#faq">Preguntas</a>
+        <a class="nav-cta" href="https://wa.me/573209129917?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20Pack%20Web%20Express">
+          Escríbenos
+        </a>
+        <a class="social-link nav-social" href="https://www.instagram.com/novadigitalstudio.co/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Nova Digital Studio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        </a>
+        <a class="social-link nav-social" href="https://www.facebook.com/novadigitalstudio" target="_blank" rel="noopener noreferrer" aria-label="Facebook Nova Digital Studio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-3 0-5 2-5 5v3H6v4h3v4h4v-4h3l1-4h-4V9c0-.6.4-1 1-1Z"/></svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="section-container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Páginas web para negocios en Colombia</p>
+          <h1>
+            Tu negocio también puede verse
+            <span class="gradient-text">profesional</span>
+            en internet
+          </h1>
+          <p class="hero-text">
+            Creamos páginas web modernas, rápidas y conectadas a WhatsApp para negocios que quieren crecer.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://wa.me/573209129917?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20Pack%20Web%20Express">
+              Quiero mi página web
+            </a>
+            <a class="button button-secondary" href="#paquetes">
+              Ver paquetes
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Logo de NOVA Studio">
+          <div class="logo-orbit"></div>
+          <img class="hero-logo" src="assets/images/nova-logo.png" alt="NOVA Studio Marketing Diseño Web">
+        </div>
+      </div>
+    </section>
+
+    <section class="section problem-section" id="problema">
+      <div class="section-container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">La primera impresión ocurre en internet</p>
+          <h2>Muchos negocios pierden <span class="gradient-text">clientes</span> porque no se ven confiables en internet</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="icon-glow" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 18.5v-13Z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>
+            </div>
+            <h3>No tienen página web</h3>
+            <p>Cuando un cliente busca información, no encuentra un lugar claro y profesional.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="icon-glow" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 15a4 4 0 0 0 4 4h1M9 5a4 4 0 0 1 4 4v1M19 9a4 4 0 0 0-4-4h-1M15 19a4 4 0 0 1-4-4v-1"/><path d="M9 9h6v6H9z"/></svg>
+            </div>
+            <h3>Sus redes no comunican bien</h3>
+            <p>Las redes ayudan, pero no siempre explican servicios, precios o formas de contacto.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="icon-glow" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M7 4h10v16H7z"/><path d="M10 8h4M10 12h4M10 16h2"/></svg>
+            </div>
+            <h3>Falta información clara</h3>
+            <p>Si el cliente no entiende rápido qué ofreces, es fácil que se vaya con otra opción.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="icon-glow" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5Z"/><path d="M9 9.5c.4 2 1.8 3.5 3.8 4l1.4-1.1 1.8.8"/></svg>
+            </div>
+            <h3>No hay botón directo a WhatsApp</h3>
+            <p>Un paso extra puede hacer que una persona interesada no escriba.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section solution-section" id="solucion">
+      <div class="section-container split-layout">
+        <div class="reveal">
+          <p class="eyebrow">Oferta principal</p>
+          <h2>Pack Web <span class="gradient-text">Express</span></h2>
+          <p>
+            Una página profesional, clara y lista para conectar visitantes con tu WhatsApp.
+          </p>
+        </div>
+
+        <ul class="check-list reveal">
+          <li>Página profesional</li>
+          <li>Botón WhatsApp</li>
+          <li>Integración redes sociales</li>
+          <li>Diseño adaptable a celular</li>
+          <li>Estructura pensada para generar mensajes</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section packages-section" id="paquetes">
+      <div class="section-container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Paquetes</p>
+          <h2>Elige el punto de partida para tu presencia digital</h2>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card featured reveal">
+            <span class="package-tag">Más vendido</span>
+            <h3>Pack Web Express</h3>
+            <p class="price">Desde COP 650.000</p>
+            <p>Ideal para negocios que necesitan presencia profesional rápida.</p>
+          </article>
+
+          <article class="price-card reveal">
+            <span class="package-tag">Más completo</span>
+            <h3>Pack Web Plus</h3>
+            <p class="price">Desde COP 900.000</p>
+            <p>Ideal para negocios que necesitan más secciones, catálogo o galería.</p>
+          </article>
+        </div>
+
+        <p class="payment-note reveal">Forma de pago: 50% de anticipo y 50% al entregar.</p>
+      </div>
+    </section>
+
+    <section class="section case-section" id="caso-real">
+      <div class="section-container case-study">
+        <div class="case-copy reveal">
+          <p class="eyebrow">Caso de estudio</p>
+          <h2>Prime <span class="gradient-text">Color</span></h2>
+          <p class="case-lead">
+            Fortalecimos la presencia digital de una marca real de pinturas y recubrimientos mediante diseño visual, contenido para redes sociales y desarrollo web.
+          </p>
+
+          <div class="case-facts" aria-label="Información de Prime Color">
+            <span>Fabricantes de pinturas y recubrimientos</span>
+            <span>Tame, Arauca</span>
+            <span>Pedidos y asesoría por WhatsApp</span>
+          </div>
+
+          <ul class="case-services">
+            <li>Diseño de identidad digital</li>
+            <li>Contenido para redes sociales</li>
+            <li>Página web en desarrollo</li>
+            <li>Optimización de WhatsApp</li>
+            <li>Material visual para campañas</li>
+          </ul>
+        </div>
+
+        <div class="case-visual reveal" aria-label="Composición visual del caso Prime Color">
+          <img class="case-showcase-image" src="assets/images/prime-color/prime color.png" alt="Mockup visual de Prime Color con redes sociales, catálogo digital y productos">
+        </div>
+
+        <div class="case-metrics reveal" aria-label="Mejoras digitales destacadas">
+          <article>
+            <strong>Marca digital organizada</strong>
+            <span>Presencia visual coherente en redes.</span>
+          </article>
+          <article>
+            <strong>Redes más profesionales</strong>
+            <span>Publicaciones para productos y campañas.</span>
+          </article>
+          <article>
+            <strong>Contacto más claro</strong>
+            <span>WhatsApp como canal comercial principal.</span>
+          </article>
+          <article>
+            <strong>Proyecto web en desarrollo</strong>
+            <span>Base lista para catálogo y conversión.</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process-section" id="proceso">
+      <div class="section-container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Así trabajamos</p>
+          <h2>Un proceso claro desde el primer mensaje</h2>
+        </div>
+
+        <ol class="process-list">
+          <li class="reveal">Revisamos tu negocio</li>
+          <li class="reveal">Definimos estructura</li>
+          <li class="reveal">Diseñamos tu página</li>
+          <li class="reveal">Conectamos WhatsApp y redes</li>
+          <li class="reveal">Publicamos y entregamos</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq">
+      <div class="section-container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2>Respuestas rápidas antes de empezar</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="reveal">
+            <summary>¿Necesito tener dominio?</summary>
+            <p>No necesariamente. Podemos empezar con una publicación gratuita y luego conectar un dominio propio.</p>
+          </details>
+          <details class="reveal">
+            <summary>¿Cuánto tarda?</summary>
+            <p>Depende del contenido y el alcance, pero el Pack Web Express está pensado para entrega rápida.</p>
+          </details>
+          <details class="reveal">
+            <summary>¿Puedo pagar por partes?</summary>
+            <p>Sí. El pago se divide en 50% de anticipo y 50% al entregar.</p>
+          </details>
+          <details class="reveal">
+            <summary>¿La página funciona en celular?</summary>
+            <p>Sí. La página se diseña responsive para verse bien en celular, tablet y computador.</p>
+          </details>
+          <details class="reveal">
+            <summary>¿Incluye WhatsApp?</summary>
+            <p>Sí. Incluye botón directo a WhatsApp con mensaje prellenado.</p>
+          </details>
+          <details class="reveal">
+            <summary>¿Puedo actualizarla después?</summary>
+            <p>Sí. Podemos hacer mejoras, agregar secciones o actualizar textos e imágenes más adelante.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contacto">
+      <div class="section-container contact-box reveal">
+        <p class="eyebrow">Contacto</p>
+        <h2>¿Listo para tener una página web profesional?</h2>
+        <p>NOVA Digital Studio</p>
+        <p>Bogotá, Colombia</p>
+        <p>Atención en toda Colombia</p>
+
+        <a class="button button-primary" href="https://wa.me/573209129917?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20Pack%20Web%20Express">
+          Escribir por WhatsApp
+        </a>
+
+        <div class="contact-socials" aria-label="Redes sociales de Nova Digital Studio">
+          <a class="social-link social-link-labeled" href="https://www.instagram.com/novadigitalstudio.co/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Nova Digital Studio">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+            <span>@novadigitalstudio.co</span>
+          </a>
+          <a class="social-link social-link-labeled" href="https://www.facebook.com/novadigitalstudio" target="_blank" rel="noopener noreferrer" aria-label="Facebook Nova Digital Studio">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-3 0-5 2-5 5v3H6v4h3v4h4v-4h3l1-4h-4V9c0-.6.4-1 1-1Z"/></svg>
+            <span>Nova Digital Studio</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>Nova Digital Studio</strong>
+        <p>Páginas web, marketing digital y diseño.</p>
+      </div>
+
+      <div class="footer-socials" aria-label="Redes sociales oficiales">
+        <a class="social-link social-link-labeled" href="https://www.instagram.com/novadigitalstudio.co/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Nova Digital Studio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          <span>@novadigitalstudio.co</span>
+        </a>
+        <a class="social-link social-link-labeled" href="https://www.facebook.com/novadigitalstudio" target="_blank" rel="noopener noreferrer" aria-label="Facebook Nova Digital Studio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-3 0-5 2-5 5v3H6v4h3v4h4v-4h3l1-4h-4V9c0-.6.4-1 1-1Z"/></svg>
+          <span>Nova Digital Studio</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
